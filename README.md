@@ -5,7 +5,7 @@
 
 ## 👋 Introduction
 
-I’m an Senior AI Engineer in Singapore. I love building AI products from the ground up, exploring what’s possible with frontier technology, and making things that have a real impact. Before AI, I was a game developer.
+I’m an AI Engineer in Singapore. I love building AI products from the ground up, exploring what’s possible with frontier technology, and making things that have a real impact. Before AI, I was a game developer.
 
 ## 🚀 Featured Projects
 
